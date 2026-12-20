@@ -3,9 +3,9 @@ package main
 import "fmt"
 
 func main() {
-	var nama, inKelas, judul string         // string
-	var menu, film, jumlah, harga, sisa int // integer
-	var bayar float64                       // float
+	var nama, inKelas, judul string
+	var menu, film, jumlah, harga, sisa int
+	var bayar float64
 	sisa1, sisa2, sisa3 := 10, 10, 10
 	fmt.Print("Nama pemesan: ")
 	fmt.Scan(&nama)
@@ -30,18 +30,18 @@ func main() {
 			fmt.Scan(&jumlah)
 			fmt.Print("Kelas (R=Reguler, V=VIP): ")
 			fmt.Scan(&inKelas)
-			inKelas += "X"            // supaya inKelas[0] selalu ada
-			kelas := rune(inKelas[0]) // char (rune)
+			inKelas += "X"
+			kelas := rune(inKelas[0])
 			if jumlah < 1 || jumlah > sisa || !(kelas == 'R' || kelas == 'V') {
 				fmt.Println("Jumlah/kelas tidak valid")
 				continue
 			}
 			total := float64(harga * jumlah)
 			if kelas == 'V' {
-				total *= 1.5 // VIP lebih mahal
+				total *= 1.5
 			}
 			if jumlah >= 5 {
-				total -= total * 0.1 // diskon 10%
+				total -= total * 0.1
 			}
 			perTiket := total
 			perTiket /= float64(jumlah)
