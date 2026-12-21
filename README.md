@@ -1,5 +1,5 @@
 # Tentang Cinema Ticketing
-Program pemesanan tiket bioskop sederhana berbasis CLI (Command Line Interface) yang dikembangkan menbahasa pemrograman Go (Golang). Program ini memungkinkan pengguna untuk memilih film, menentukan jumlah tiket dan kelas tempat duduk (Reguler/VIP), menghitung total pembayaran dan diskon , serta mencetak tiket dan menghitung uang kembalian.
+Program pemesanan tiket bioskop sederhana berbasis CLI (Command Line Interface) yang dikembangkan menggunakan bahasa pemrograman Go (Golang). Program ini memungkinkan pengguna untuk memilih film, menentukan jumlah tiket dan kelas tempat duduk (Reguler/VIP), menghitung total pembayaran dan diskon , serta mencetak tiket dan menghitung uang kembalian.
 
 # Anggota Kelompok
 Muhammad Rafi - 110022600131
