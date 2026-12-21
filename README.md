@@ -15,6 +15,7 @@ Pada menu Pesan Tiket, pengguna memilih film, jumlah tiket, dan kelas (Reguler a
 
 # Psuedocode
     PROGRAM CinemaTicketing
+    
     KAMUS
     nama, inKelas, judul : string
     kelas                : character
