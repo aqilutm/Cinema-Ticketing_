@@ -23,6 +23,7 @@ Pada menu Pesan Tiket, pengguna memilih film, jumlah tiket, dan kelas (Reguler a
     sisa1, sisa2, sisa3  : integer
     bayar, total         : real
     perTiket             : real
+   
     ALGORITMA
     sisa1 ← 10
     sisa2 ← 10
